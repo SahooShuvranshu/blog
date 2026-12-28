@@ -3,6 +3,7 @@ title: "What Is Git & GitHub? Who Created It and How Can You Learn It"
 date: "2025-02-03"
 description: "A complete beginner-friendly guide to Git and GitHub — their origin story, why they exist, how they work, and how anyone can start learning them step by step."
 slug: "beginner-guide-git-github"
+tags: [git, github, beginners]
 ---
 
 ## Introduction — When Code Had No Memory
@@ -16,8 +17,6 @@ If it did break, there was no easy way back. Developers used file names like
 Mistakes were permanent. Collaboration was painful.
 
 Then came **Git** — quietly solving a problem most beginners don’t even realize exists yet.
-
-![]()
 
 This is the story of **Git**, **GitHub**, the people behind them, and how *you* can learn them — even if you’re just starting out.
 

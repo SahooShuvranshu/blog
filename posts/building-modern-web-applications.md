@@ -3,6 +3,7 @@ title: Building Modern Web Applications
 date: 2026-01-03
 description: Exploring the latest trends in web development, from frameworks to best practices for scalable applications.
 slug: building-modern-web-applications
+tags: [web-dev, architecture, python]
 ---
 
 # Building Modern Web Applications

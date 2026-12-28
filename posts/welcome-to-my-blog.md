@@ -3,6 +3,7 @@ title: Welcome to My Blog
 date: 2026-01-04
 description: The first post on my new blog. Learn about what I'll be writing about and why I started this journey.
 slug: welcome-to-my-blog
+tags: [meta, intro]
 ---
 
 # Welcome to My Blog! 🎉

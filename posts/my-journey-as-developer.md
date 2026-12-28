@@ -3,6 +3,7 @@ title: My Journey as a Developer
 date: 2026-01-02
 description: A reflection on my path in software development, the challenges I've faced, and lessons learned along the way.
 slug: my-journey-as-developer
+tags: [career, journey]
 ---
 
 # My Journey as a Developer
