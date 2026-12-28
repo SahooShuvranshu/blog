@@ -32,4 +32,4 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 ## Contact Information
 
-Vulnerability reports, harassment, or other code of conduct concerns can be reported directly to the maintainer at [sahooshuvranshusekhar@gmail.com](mailto:sahooshuvranshusekhar@gmail.com).
+Vulnerability reports, harassment, or other code of conduct concerns can be reported directly to the maintainer at [contact@sahooshuvranshu.is-a.dev](mailto:contact@sahooshuvranshu.is-a.dev).

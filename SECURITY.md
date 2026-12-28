@@ -12,6 +12,6 @@ Only the latest version of the repository is actively supported with security up
 
 Please do not open a public issue on GitHub for security vulnerabilities. Instead, report security bugs or concerns directly via email to:
 
-**sahooshuvranshusekhar@gmail.com**
+**contact@sahooshuvranshu.is-a.dev**
 
 We will acknowledge receipt of your vulnerability report within 48 hours and work with you to resolve the concern.
