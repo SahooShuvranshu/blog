@@ -32,6 +32,10 @@ Built with a **zero-framework Node.js generator**, pre-rendered clean `/<slug>/`
 [![Stars](https://img.shields.io/github/stars/SahooShuvranshu/blog?style=for-the-badge&color=FFD700&logo=github)](https://github.com/SahooShuvranshu/blog/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/SahooShuvranshu/blog?style=for-the-badge&color=3ba55c&logo=git)](https://github.com/SahooShuvranshu/blog/commits/main)
 
+<br />
+
+![Blog Views](https://count.getloli.com/@SahooShuvranshu-blog?name=SahooShuvranshu-blog&theme=nixietube&padding=6&offset=0&align=top&scale=0.6&pixelated=1&darkmode=auto)
+
 </div>
 
 ---
