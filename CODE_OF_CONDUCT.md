@@ -1,35 +1,36 @@
-# Contributor Covenant Code of Conduct
+<div align="center">
 
-## Our Pledge
+# Code of Conduct
 
-We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, color, religion, or sexual identity and orientation.
+**Contributor Covenant — Keeping [sahooshuvranshu.is-a.dev/blog/](https://sahooshuvranshu.is-a.dev/blog/) welcoming, respectful, and constructive.**
 
-We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community.
+</div>
 
-## Our Standards
+---
 
-Examples of behavior that contributes to a positive environment for our community include:
-* Demonstrating empathy and kindness toward other people
-* Being respectful of differing opinions, viewpoints, and experiences
-* Giving and gracefully accepting constructive feedback
-* Accepting responsibility and apologizing to those affected by our mistakes, and learning from the experience
-* Focusing on what is best for the overall community
+## 🤝 Our Pledge
 
-Examples of unacceptable behavior include:
-* The use of sexualized language or imagery, and unwelcome sexual attention or advances
-* Trolling, insulting or derogatory comments, and personal or political attacks
-* Public or private harassment
-* Publishing others' private information, such as a physical or email address, without their explicit permission
-* Other conduct which could reasonably be considered inappropriate in a professional setting
+We pledge to make participation in this project — and across the wider [sahooshuvranshu.is-a.dev](https://sahooshuvranshu.is-a.dev/) ecosystem — a harassment-free experience for everyone, regardless of age, body size, disability, ethnicity, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, color, religion, or sexual identity and orientation.
 
-## Enforcement Responsibilities
+---
 
-Community leaders are responsible for clarifying and enforcing our standards of acceptable behavior and will take appropriate and fair corrective action in response to any behavior they deem inappropriate, threatening, offensive, or harmful.
+## ✅ Expected vs. Unacceptable Behavior
 
-## Scope
+| Expected Behavior | Unacceptable Behavior |
+| :--- | :--- |
+| Empathy, kindness, and constructive feedback | Harassment, trolling, insults, or personal attacks |
+| Respect for differing viewpoints and experience levels | Sexualized language, imagery, or unwelcome attention |
+| Taking responsibility for mistakes and learning from them | Publishing anyone's private information without consent |
+| Focusing on what is best for the community | Any conduct inappropriate in a professional setting |
 
-This Code of Conduct applies within all community spaces, and also applies when an individual is officially representing the community in public spaces.
+---
 
-## Contact Information
+## 🛡️ Scope & Enforcement
 
-Vulnerability reports, harassment, or other code of conduct concerns can be reported directly to the maintainer at [contact@sahooshuvranshu.is-a.dev](mailto:contact@sahooshuvranshu.is-a.dev).
+This Code of Conduct applies across all repository spaces (issues, pull requests, discussions) and when representing this project publicly. Maintainers will take fair, appropriate corrective action when behavior violates these standards.
+
+---
+
+## 📬 Reporting Concerns
+
+Report unacceptable behavior or concerns privately to **[contact@sahooshuvranshu.is-a.dev](mailto:contact@sahooshuvranshu.is-a.dev)**. All reports are reviewed promptly and confidentially.
