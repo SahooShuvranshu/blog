@@ -38,7 +38,7 @@ html {
 
 body {
     background-color: var(--bg-base);
-    background-image: url('https://sahooshuvranshu.is-a.dev/images/bg.gif');
+    background-image: url('./images/bg.gif');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -95,7 +95,7 @@ body {
 .discord-banner {
     height: 200px;
     background: linear-gradient(45deg, #667eea 0%, #764ba2 100%);
-    background-image: url('https://sahooshuvranshu.is-a.dev/images/banner.gif');
+    background-image: url('./images/banner.gif');
     background-size: cover;
     background-position: center;
     position: relative;

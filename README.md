@@ -34,7 +34,7 @@ Built with a **zero-framework Node.js generator**, pre-rendered clean `/<slug>/`
 
 <br />
 
-![Blog Views](https://count.getloli.com/@SahooShuvranshu-blog?name=SahooShuvranshu-blog&theme=3d-num&padding=6&offset=0&align=top&scale=0.6&pixelated=1&darkmode=auto)
+![Blog Views](https://count.getloli.com/@SahooShuvranshu-blog?name=SahooShuvranshu-blog&theme=3d-num&padding=6&offset=0&align=top&scale=0.6&pixelated=1&darkmode=1)
 
 </div>
 

@@ -289,12 +289,15 @@ function renderHead({ title, description, canonicalUrl, ogType = 'website', keyw
 
     <!-- Open Graph -->
     <meta property="og:type" content="${escapeHtml(ogType)}">
+    <meta property="og:locale" content="${escapeHtml(siteConfig.ogLocale)}">
     <meta property="og:url" content="${escapeHtml(canonicalUrl)}">
     <meta property="og:title" content="${escapeHtml(title)}">
     <meta property="og:description" content="${escapeHtml(description)}">
     <meta property="og:image" content="${escapeHtml(siteConfig.ogImage)}">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="${escapeHtml(siteConfig.ogImageType)}">
+    <meta property="og:image:alt" content="${escapeHtml(siteConfig.ogImageAlt)}">
     <meta property="og:site_name" content="${escapeHtml(siteConfig.title)}">${publishedMeta}
 
     <!-- Twitter -->
@@ -303,6 +306,8 @@ function renderHead({ title, description, canonicalUrl, ogType = 'website', keyw
     <meta name="twitter:title" content="${escapeHtml(title)}">
     <meta name="twitter:description" content="${escapeHtml(description)}">
     <meta name="twitter:image" content="${escapeHtml(siteConfig.ogImage)}">
+    <meta name="twitter:image:alt" content="${escapeHtml(siteConfig.ogImageAlt)}">
+    <meta name="twitter:site" content="${escapeHtml(siteConfig.twitterHandle)}">
     <meta name="twitter:creator" content="${escapeHtml(siteConfig.twitterHandle)}">
 
     <link rel="icon" type="image/x-icon" href="${escapeHtml(siteConfig.avatarUrl)}">
@@ -311,6 +316,37 @@ function renderHead({ title, description, canonicalUrl, ogType = 'website', keyw
 
     <link rel="stylesheet" href="${escapeHtml(assetPrefix)}styles.css">${ldTag}
 </head>`;
+}
+
+function baseGraphNodes() {
+  return [
+    {
+      '@type': 'Person',
+      '@id': `${siteConfig.authorUrl}/#person`,
+      name: siteConfig.author,
+      alternateName: [siteConfig.shortName, siteConfig.handle],
+      url: siteConfig.authorUrl,
+      image: siteConfig.avatarUrl,
+      jobTitle: 'Data Scientist & Machine Learning Developer',
+      worksFor: {
+        '@type': 'Organization',
+        name: siteConfig.organization,
+        url: siteConfig.organizationUrl
+      },
+      sameAs: [
+        siteConfig.githubProfile,
+        'https://twitter.com/Its_Shuvranshu',
+        siteConfig.organizationUrl
+      ]
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${siteConfig.authorUrl}/#website`,
+      name: siteConfig.author,
+      url: siteConfig.authorUrl,
+      publisher: { '@id': `${siteConfig.authorUrl}/#person` }
+    }
+  ];
 }
 
 function buildHomePage(posts) {
@@ -352,28 +388,29 @@ function buildHomePage(posts) {
 
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'Blog',
-    name: siteConfig.title,
-    description: siteConfig.description,
-    url: `${siteConfig.baseUrl}/`,
-    author: {
-      '@type': 'Person',
-      name: siteConfig.author,
-      url: siteConfig.authorUrl,
-      sameAs: [
-        siteConfig.githubProfile,
-        'https://twitter.com/Its_Shuvranshu'
-      ]
-    },
-    blogPost: posts.map(p => ({
-      '@type': 'BlogPosting',
-      headline: p.title,
-      description: p.description,
-      datePublished: p.date,
-      keywords: p.tags.join(', '),
-      author: { '@type': 'Person', name: siteConfig.author },
-      url: `${siteConfig.baseUrl}/${p.slug}/`
-    }))
+    '@graph': [
+      ...baseGraphNodes(),
+      {
+        '@type': 'Blog',
+        '@id': `${siteConfig.baseUrl}/#blog`,
+        name: siteConfig.title,
+        description: siteConfig.description,
+        url: `${siteConfig.baseUrl}/`,
+        inLanguage: siteConfig.language,
+        author: { '@id': `${siteConfig.authorUrl}/#person` },
+        publisher: { '@id': `${siteConfig.authorUrl}/#person` },
+        isPartOf: { '@id': `${siteConfig.authorUrl}/#website` },
+        blogPost: posts.map(p => ({
+          '@type': 'BlogPosting',
+          headline: p.title,
+          description: p.description,
+          datePublished: p.date,
+          keywords: p.tags.join(', '),
+          author: { '@id': `${siteConfig.authorUrl}/#person` },
+          url: `${siteConfig.baseUrl}/${p.slug}/`
+        }))
+      }
+    ]
   };
 
   return `${renderHead({
@@ -520,33 +557,29 @@ function buildPostPage(post, prevPost, nextPost) {
 
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'BlogPosting',
-    headline: post.title,
-    description: post.description,
-    datePublished: post.date,
-    dateModified: post.updated || post.date,
-    wordCount: post.words,
-    keywords: post.tags.join(', '),
-    author: {
-      '@type': 'Person',
-      name: siteConfig.author,
-      url: siteConfig.authorUrl,
-      sameAs: [
-        siteConfig.githubProfile,
-        'https://twitter.com/Its_Shuvranshu'
-      ]
-    },
-    publisher: {
-      '@type': 'Person',
-      name: siteConfig.author,
-      url: siteConfig.authorUrl
-    },
-    url: canonicalUrl,
-    mainEntityOfPage: {
-      '@type': 'WebPage',
-      '@id': canonicalUrl
-    },
-    image: siteConfig.ogImage
+    '@graph': [
+      ...baseGraphNodes(),
+      {
+        '@type': 'BlogPosting',
+        '@id': `${canonicalUrl}#article`,
+        headline: post.title,
+        description: post.description,
+        datePublished: post.date,
+        dateModified: post.updated || post.date,
+        wordCount: post.words,
+        keywords: post.tags.join(', '),
+        inLanguage: siteConfig.language,
+        author: { '@id': `${siteConfig.authorUrl}/#person` },
+        publisher: { '@id': `${siteConfig.authorUrl}/#person` },
+        isPartOf: { '@id': `${siteConfig.baseUrl}/#blog` },
+        url: canonicalUrl,
+        mainEntityOfPage: {
+          '@type': 'WebPage',
+          '@id': canonicalUrl
+        },
+        image: siteConfig.ogImage
+      }
+    ]
   };
 
   return `${renderHead({
@@ -652,6 +685,38 @@ function build404Page() {
     </main>
 </body>
 </html>
+`;
+}
+
+function buildRobotsTxt() {
+  return `User-agent: *
+Allow: /
+
+Sitemap: ${siteConfig.baseUrl}/sitemap.xml
+`;
+}
+
+function buildLlmsTxt(posts) {
+  const list = posts
+    .map(p => `- [${p.title}](${siteConfig.baseUrl}/${p.slug}/) (${p.date}, ${p.readTimeLabel}, tags: ${p.tags.join(', ') || 'general'}): ${p.description}`)
+    .join('\n');
+
+  return `# ${siteConfig.title}
+
+> ${siteConfig.description}
+
+- Author: ${siteConfig.author} (${siteConfig.handle})
+- Organization: ${siteConfig.organization} (${siteConfig.organizationUrl})
+- Location: ${siteConfig.location}
+- Main Portfolio: ${siteConfig.authorUrl}/
+- Blog: ${siteConfig.baseUrl}/
+- RSS Feed: ${siteConfig.baseUrl}/feed.xml
+- Sitemap: ${siteConfig.baseUrl}/sitemap.xml
+- Contact: ${siteConfig.email}
+
+## Articles
+
+${list}
 `;
 }
 
@@ -785,12 +850,18 @@ function main() {
   );
   fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), buildSitemap(posts), 'utf8');
   fs.writeFileSync(path.join(DIST_DIR, 'feed.xml'), buildRssFeed(posts), 'utf8');
+  fs.writeFileSync(path.join(DIST_DIR, 'robots.txt'), buildRobotsTxt(), 'utf8');
+  fs.writeFileSync(path.join(DIST_DIR, 'llms.txt'), buildLlmsTxt(posts), 'utf8');
 
-  // Copy static assets
+  // Copy static assets & local images
   fs.copyFileSync(path.join(SRC_DIR, 'styles.css'), path.join(DIST_DIR, 'styles.css'));
   fs.copyFileSync(path.join(SRC_DIR, 'blog.js'), path.join(DIST_DIR, 'blog.js'));
   fs.copyFileSync(path.join(SRC_DIR, 'redirect.js'), path.join(DIST_DIR, 'redirect.js'));
   fs.copyFileSync(path.join(SRC_DIR, 'snow.js'), path.join(DIST_DIR, 'snow.js'));
+  const imagesDir = path.join(ROOT, 'images');
+  if (fs.existsSync(imagesDir)) {
+    fs.cpSync(imagesDir, path.join(DIST_DIR, 'images'), { recursive: true });
+  }
   fs.writeFileSync(path.join(DIST_DIR, '.nojekyll'), '', 'utf8');
 
   console.log(`Built ${posts.length} posts into dist/`);
