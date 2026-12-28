@@ -46,8 +46,12 @@ for (const post of postsJson) {
 
 // 4. Verify homepage CSP, search/tag UI, and JS syntax
 const homeHtml = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
-assert.ok(homeHtml.includes('id="blog-search"'), 'Missing search input on homepage');
-assert.ok(homeHtml.includes('id="tag-filters"'), 'Missing tag filters on homepage');
+if (postsJson.length > 0) {
+  assert.ok(homeHtml.includes('id="blog-search"'), 'Missing search input on homepage');
+  assert.ok(homeHtml.includes('id="tag-filters"'), 'Missing tag filters on homepage');
+} else {
+  assert.ok(homeHtml.includes('No posts yet'), 'Missing empty-state message when there are 0 posts');
+}
 assert.ok(homeHtml.includes('Content-Security-Policy'), 'Missing CSP meta tag on homepage');
 assert.ok(homeHtml.includes('"@graph"'), 'Missing Schema.org @graph on homepage');
 assert.ok(homeHtml.includes('social-preview.jpg?v=2'), 'Missing ?v=2 OG image cache-buster on homepage');

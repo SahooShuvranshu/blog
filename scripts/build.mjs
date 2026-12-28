@@ -468,7 +468,7 @@ function buildHomePage(posts) {
                 </div>
             </section>
 
-            <section class="blog-controls" aria-label="Search and filter posts">
+            ${posts.length > 0 ? `<section class="blog-controls" aria-label="Search and filter posts">
                 <div class="search-row">
                     <input type="search" id="blog-search" class="search-input" placeholder="Search posts by title, topic, or tag..." aria-label="Search blog posts">
                     <span class="results-count" id="results-count">${posts.length} of ${posts.length} posts</span>
@@ -486,7 +486,10 @@ ${cardsHtml}
                 <div class="empty-icon" aria-hidden="true">🔍</div>
                 <div class="empty-text">No posts match your search or selected tags.</div>
                 <button type="button" id="clear-filters-btn" class="clear-filters-btn">Clear filters</button>
-            </div>
+            </div>` : `<section class="empty-state" aria-label="No posts yet">
+                <div class="empty-icon" aria-hidden="true">📭</div>
+                <div class="empty-text">No posts yet — fresh articles on AI, ML, Python &amp; Linux coming soon!</div>
+            </section>`}
         </div>
 
         ${renderFooter()}
