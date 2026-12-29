@@ -168,5 +168,5 @@ Push to `main` — [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml
 - **Docs:** [Contributing](CONTRIBUTING.md) • [Code of Conduct](CODE_OF_CONDUCT.md) • [Security Policy](SECURITY.md) • [MIT License](LICENSE)
 
 <div align="center">
-  <sub>Made with 💜 and ☕ by <b>Shuvransu Sekhar Sahoo</b> • © 2026 All Rights Reserved</sub>
+  <sub>Made with ❤️ and ☕ by <b>Shuvransu Sekhar Sahoo</b> • © 2026 All Rights Reserved</sub>
 </div>

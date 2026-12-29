@@ -226,7 +226,7 @@ function renderFooter() {
     <footer class="discord-footer">
         <div class="discord-footer-content">
             <div class="discord-footer-text">
-                Made with 💜 and ☕ by <span class="discord-footer-highlight">${escapeHtml(siteConfig.author)}</span>
+                Made with ❤️ and ☕ by <span class="discord-footer-highlight">${escapeHtml(siteConfig.author)}</span>
             </div>
             <div class="discord-footer-links">
                 <a href="${escapeHtml(siteConfig.repoUrl)}" target="_blank" rel="noopener noreferrer" class="discord-footer-link" title="View Source Code">
@@ -431,6 +431,7 @@ function buildHomePage(posts) {
                 <span>LATEST POSTS</span>
             </div>
             <div class="header-right">
+                <a href="${escapeHtml(siteConfig.slotUrl)}" class="slot-btn">Slot</a>
                 <a href="${escapeHtml(siteConfig.socialsUrl)}" class="socials-btn">Socials</a>
                 <a href="${escapeHtml(siteConfig.authorUrl)}/" class="back-btn">Home</a>
             </div>
@@ -610,6 +611,7 @@ function buildPostPage(post, prevPost, nextPost) {
             </div>
             <div class="header-right">
                 <a href="../" class="blog-nav-btn">← Blog</a>
+                <a href="${escapeHtml(siteConfig.slotUrl)}" class="slot-btn">Slot</a>
                 <a href="${escapeHtml(siteConfig.socialsUrl)}" class="socials-btn">Socials</a>
                 <a href="${escapeHtml(siteConfig.authorUrl)}/" class="back-btn">Home</a>
             </div>

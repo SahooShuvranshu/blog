@@ -153,6 +153,7 @@ body {
 /* Buttons */
 .back-btn,
 .socials-btn,
+.slot-btn,
 .blog-nav-btn,
 .clear-filters-btn,
 .error-btn {
@@ -176,24 +177,46 @@ body {
 }
 
 .back-btn {
+    background-color: var(--bg-surface);
+    border: 2px solid var(--border-subtle);
+}
+
+.back-btn:hover {
+    background-color: var(--bg-hover);
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0 var(--border-dark);
+}
+
+.socials-btn {
     background-color: var(--accent-green);
     border: 2px solid var(--accent-green-dark);
 }
 
-.back-btn:hover {
+.socials-btn:hover {
     background-color: var(--accent-green-dark);
     transform: translate(-1px, -1px);
     box-shadow: 3px 3px 0 var(--border-dark);
 }
 
-.socials-btn,
+.slot-btn {
+    background-color: var(--accent-amber);
+    color: var(--border-dark);
+    border: 2px solid #d98b10;
+    font-weight: 700;
+}
+
+.slot-btn:hover {
+    background-color: #d98b10;
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0 var(--border-dark);
+}
+
 .error-btn,
 .clear-filters-btn {
     background-color: var(--accent-blurple);
     border: 2px solid var(--accent-blurple-dark);
 }
 
-.socials-btn:hover,
 .error-btn:hover,
 .clear-filters-btn:hover {
     background-color: var(--accent-blurple-dark);
@@ -202,12 +225,12 @@ body {
 }
 
 .blog-nav-btn {
-    background-color: var(--bg-hover);
-    border: 2px solid var(--bg-deep);
+    background-color: var(--accent-blurple);
+    border: 2px solid var(--accent-blurple-dark);
 }
 
 .blog-nav-btn:hover {
-    background-color: #4f545c;
+    background-color: var(--accent-blurple-dark);
     transform: translate(-1px, -1px);
     box-shadow: 3px 3px 0 var(--border-dark);
 }
@@ -1021,6 +1044,7 @@ body {
 
     .back-btn,
     .socials-btn,
+    .slot-btn,
     .blog-nav-btn {
         font-size: 12px;
         min-height: 40px;
@@ -1082,6 +1106,7 @@ body {
     }
 
     .socials-btn,
+    .slot-btn,
     .back-btn,
     .blog-nav-btn,
     .clear-filters-btn,
@@ -1155,6 +1180,7 @@ body {
     .post-card,
     .back-btn,
     .socials-btn,
+    .slot-btn,
     .blog-nav-btn,
     .clear-filters-btn,
     .error-btn,

@@ -12,6 +12,7 @@ export const siteConfig = {
   organizationUrl: "https://github.com/Crystal-Studio-Labs",
   authorUrl: "https://sahooshuvranshu.is-a.dev",
   socialsUrl: "https://sahooshuvranshu.is-a.dev/socials/",
+  slotUrl: "https://sahooshuvranshu.is-a.dev/slot/",
   baseUrl: "https://sahooshuvranshu.is-a.dev/blog",
   email: "contact@sahooshuvranshu.is-a.dev",
   repoUrl: "https://github.com/SahooShuvranshu/blog",
