@@ -44,9 +44,9 @@ export const CSP_META = [
   "default-src 'self'",
   "img-src 'self' https://sahooshuvranshu.is-a.dev https://avatars.githubusercontent.com https: data:",
   "style-src 'self' 'unsafe-inline'",
-  "script-src 'self' https://giscus.app",
+  "script-src 'self' https://giscus.app https://static.cloudflareinsights.com",
   "frame-src https://giscus.app",
-  "connect-src 'self' https://giscus.app",
+  "connect-src 'self' https://giscus.app https://cloudflareinsights.com",
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self'"

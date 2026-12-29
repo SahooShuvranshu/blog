@@ -314,7 +314,7 @@ function renderHead({ title, description, canonicalUrl, ogType = 'website', keyw
     <link rel="apple-touch-icon" href="${escapeHtml(siteConfig.avatarUrl)}">
     <meta name="theme-color" content="${escapeHtml(siteConfig.themeColor)}">
 
-    <link rel="stylesheet" href="${escapeHtml(assetPrefix)}styles.css">${ldTag}
+    <link rel="stylesheet" href="${escapeHtml(assetPrefix)}styles.css?v=2">${ldTag}
 </head>`;
 }
 
@@ -431,7 +431,7 @@ function buildHomePage(posts) {
                 <span>LATEST POSTS</span>
             </div>
             <div class="header-right">
-                <a href="${escapeHtml(siteConfig.slotUrl)}" class="slot-btn">Slot</a>
+                <a href="${escapeHtml(siteConfig.slotUrl)}" class="slot-btn" title="Book a Session">Book</a>
                 <a href="${escapeHtml(siteConfig.socialsUrl)}" class="socials-btn">Socials</a>
                 <a href="${escapeHtml(siteConfig.authorUrl)}/" class="back-btn">Home</a>
             </div>
@@ -611,7 +611,7 @@ function buildPostPage(post, prevPost, nextPost) {
             </div>
             <div class="header-right">
                 <a href="../" class="blog-nav-btn">← Blog</a>
-                <a href="${escapeHtml(siteConfig.slotUrl)}" class="slot-btn">Slot</a>
+                <a href="${escapeHtml(siteConfig.slotUrl)}" class="slot-btn" title="Book a Session">Book</a>
                 <a href="${escapeHtml(siteConfig.socialsUrl)}" class="socials-btn">Socials</a>
                 <a href="${escapeHtml(siteConfig.authorUrl)}/" class="back-btn">Home</a>
             </div>

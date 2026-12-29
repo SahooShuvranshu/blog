@@ -161,13 +161,13 @@ body {
     border-radius: 0;
     padding: 8px 12px;
     min-height: 36px;
-    font-size: 13px;
-    font-weight: 600;
+    font-size: 14px;
+    font-weight: 500;
     cursor: pointer;
     transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
     box-shadow: 2px 2px 0 var(--border-dark);
     font-family: var(--font-mono);
-    letter-spacing: 0.4px;
+    letter-spacing: 0.5px;
     text-decoration: none;
     display: inline-flex;
     align-items: center;
@@ -199,16 +199,22 @@ body {
 }
 
 .slot-btn {
-    background-color: var(--accent-amber);
-    color: var(--border-dark);
-    border: 2px solid #d98b10;
-    font-weight: 700;
+    background-color: #ed4245;
+    color: #ffffff;
+    border: 2px solid #c03537;
+    border-radius: 0;
+    box-shadow: 2px 2px 0 #18191c;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    padding: 8px 12px;
 }
 
 .slot-btn:hover {
-    background-color: #d98b10;
+    background-color: #c03537;
     transform: translate(-1px, -1px);
-    box-shadow: 3px 3px 0 var(--border-dark);
+    box-shadow: 3px 3px 0 #18191c;
 }
 
 .error-btn,
