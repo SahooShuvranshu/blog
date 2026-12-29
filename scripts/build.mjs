@@ -314,7 +314,7 @@ function renderHead({ title, description, canonicalUrl, ogType = 'website', keyw
     <link rel="apple-touch-icon" href="${escapeHtml(siteConfig.avatarUrl)}">
     <meta name="theme-color" content="${escapeHtml(siteConfig.themeColor)}">
 
-    <link rel="stylesheet" href="${escapeHtml(assetPrefix)}styles.css?v=2">${ldTag}
+    <link rel="stylesheet" href="${escapeHtml(assetPrefix)}styles.css?v=3">${ldTag}
 </head>`;
 }
 

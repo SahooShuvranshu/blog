@@ -46,11 +46,12 @@ body {
     font-family: var(--font-sans);
     min-height: 100vh;
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     justify-content: center;
     color: var(--text-primary);
     line-height: 1.5;
-    padding: 20px 12px;
+    margin: 0;
+    padding: 0;
 }
 
 /* Reading Progress Bar (Post pages) */
@@ -72,15 +73,16 @@ body {
     transition: width 0.08s linear;
 }
 
-/* Adaptive Main Container */
+/* Main Container (1:1 with css/discord-retro.css) */
 .discord-container {
     background-color: var(--bg-surface);
     border-radius: 0;
-    width: 100%;
-    margin: 20px auto;
+    max-width: 600px;
+    width: 60vw;
+    margin: 40px auto;
     overflow: visible;
-    box-shadow: 6px 6px 0 var(--border-dark);
-    border: 2px solid var(--border-subtle);
+    box-shadow: 6px 6px 0 #18191c;
+    border: 2px solid #40444b;
 }
 
 .container-home {
@@ -88,7 +90,7 @@ body {
 }
 
 .container-post {
-    max-width: 720px;
+    max-width: 600px;
 }
 
 /* Banner */
@@ -205,16 +207,33 @@ body {
     border-radius: 0;
     box-shadow: 2px 2px 0 #18191c;
     font-family: 'Courier New', Courier, monospace;
-    font-size: 14px;
+    font-size: 12.5px;
     font-weight: 500;
     letter-spacing: 0.5px;
-    padding: 8px 12px;
+    padding: 6px 11px;
+    margin: 0;
 }
 
 .slot-btn:hover {
     background-color: #c03537;
     transform: translate(-1px, -1px);
     box-shadow: 3px 3px 0 #18191c;
+}
+
+.header-right .back-btn,
+.header-right .socials-btn,
+.header-right .slot-btn,
+.header-right .blog-nav-btn {
+    padding: 6px 11px;
+    min-height: 0;
+    font-size: 12.5px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 0;
+    border-width: 2px;
+    box-shadow: 2px 2px 0 #18191c;
+    margin: 0;
 }
 
 .error-btn,
@@ -1030,13 +1049,10 @@ body {
 
 /* Responsive Breakpoints */
 @media (max-width: 768px) {
-    body {
-        padding: 10px 8px;
-    }
-
     .discord-container {
-        margin: 8px auto;
-        box-shadow: 4px 4px 0 var(--border-dark);
+        width: 95vw;
+        margin: 20px auto;
+        box-shadow: 4px 4px 0 #18191c;
     }
 
     .blog-header,
@@ -1048,12 +1064,12 @@ body {
         font-size: 11px;
     }
 
-    .back-btn,
-    .socials-btn,
-    .slot-btn,
-    .blog-nav-btn {
-        font-size: 12px;
-        min-height: 40px;
+    .header-right .back-btn,
+    .header-right .socials-btn,
+    .header-right .slot-btn,
+    .header-right .blog-nav-btn {
+        font-size: 11px;
+        padding: 5px 9px;
     }
 
     .welcome-highlights {
@@ -1080,12 +1096,14 @@ body {
 
 @media (max-width: 480px) {
     body {
-        padding: 4px;
+        align-items: flex-start;
+        padding: 0;
     }
 
     .discord-container {
-        margin: 4px auto;
-        box-shadow: 3px 3px 0 var(--border-dark);
+        width: 98vw;
+        margin: 10px auto;
+        box-shadow: 3px 3px 0 #18191c;
     }
 
     .discord-banner {
@@ -1111,10 +1129,18 @@ body {
         justify-content: center;
     }
 
-    .socials-btn,
-    .slot-btn,
-    .back-btn,
-    .blog-nav-btn,
+    .header-right .socials-btn,
+    .header-right .slot-btn,
+    .header-right .back-btn,
+    .header-right .blog-nav-btn {
+        flex: 1 1 0;
+        min-width: 0;
+        max-width: none;
+        font-size: 11px;
+        padding: 6px 8px;
+        justify-content: center;
+    }
+
     .clear-filters-btn,
     .error-btn {
         font-size: 12px;
